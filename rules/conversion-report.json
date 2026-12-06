@@ -1,10 +1,10 @@
 {
   "upstream_repository": "MetaCubeX/meta-rules-dat",
-  "upstream_commit": "a21da30d247e3a23b4193191da62e5e444a5dcda",
+  "upstream_commit": "5864ccbd4a7eb90c25f6fe6207348b922a9e07eb",
   "mode": "native-compatibility; archived regex rules are NOT active",
   "sets": {
     "GeositeCN": {
-      "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/a21da30d247e3a23b4193191da62e5e444a5dcda/geo/geosite/cn.json",
+      "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5864ccbd4a7eb90c25f6fe6207348b922a9e07eb/geo/geosite/cn.json",
       "source_sha256": "d89b0db6c1592a70bc2bde4cca69c6d773170a55f20597bd1bc6887bcfdae2fb",
       "source_counts": {
         "domain_suffix": 110177
@@ -13,23 +13,23 @@
       "unconverted_regex_count": 0
     },
     "GeoIPCN": {
-      "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/a21da30d247e3a23b4193191da62e5e444a5dcda/geo/geoip/cn.json",
-      "source_sha256": "945b7ba31cf0784d8f37271217e60f0d2c633952ea8746aa1734245d077ab4d8",
+      "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5864ccbd4a7eb90c25f6fe6207348b922a9e07eb/geo/geoip/cn.json",
+      "source_sha256": "b4bc4b101ae3f713bfb719347bcf649bd26e734c69cca6309c8cfabcea436f16",
       "source_counts": {
-        "ip_cidr": 9735
+        "ip_cidr": 5402
       },
-      "native_rule_count": 9735,
+      "native_rule_count": 5402,
       "unconverted_regex_count": 0
     },
     "Geolocation-!CN": {
-      "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/a21da30d247e3a23b4193191da62e5e444a5dcda/geo/geosite/geolocation-!cn.json",
-      "source_sha256": "1a2d23ef09c3619dd4e04d918575379c1a347251b8998fd77b1981457bf1f6fd",
+      "source_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5864ccbd4a7eb90c25f6fe6207348b922a9e07eb/geo/geosite/geolocation-!cn.json",
+      "source_sha256": "04a570f023e7c55d54779627709227216158304f4ecfe0f62e909cde37c75125",
       "source_counts": {
-        "domain": 776,
-        "domain_suffix": 26473,
+        "domain": 772,
+        "domain_suffix": 26489,
         "domain_regex": 151
       },
-      "native_rule_count": 27249,
+      "native_rule_count": 27261,
       "unconverted_regex_count": 151
     }
   }
