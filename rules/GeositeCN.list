@@ -1,4 +1,4 @@
-# Generated from https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5864ccbd4a7eb90c25f6fe6207348b922a9e07eb/geo/geosite/cn.json
+# Generated from https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/da68e20e112f8bc93760e2da4b9bb4021d347088/geo/geosite/cn.json
 # Native Shadowrocket rules; policy is supplied by RULE-SET in the main config.
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
